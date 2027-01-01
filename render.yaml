@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: yubeyou
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: PORT
+        fromService:
+          type: web
+          name: yubeyou
+          property: port
