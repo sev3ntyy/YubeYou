@@ -11,6 +11,11 @@ __pycache__/
 .venv/
 venv/
 
+# Секреты и локальная БД FastAPI
+backend/.env
+data/*.db
+data/yubeyou_fastapi.db
+
 # Редакторы / система
 .vscode/
 .idea/
